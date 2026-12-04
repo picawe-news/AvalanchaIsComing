@@ -4,7 +4,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Víctimas por avalancha',es,Impacts,#4287f5,#638ed1,2,0.0586075268704551
 'Zona de avalanchas',es,Hazard,#4287f5,#c0dcff,1,0.0564167129061064
 'Alud',es,Hazard,#4287f5,#4a8df7,1,0.0499718848979349
-'Desprendimiento de nieve',es,Hazard,#4287f5,#5a99fa,1,0.0495083608997915
 'Avalancha de nieve',es,Hazard,#4287f5,#3f7eee,1,0.0486733979263973
 'avalanchas muertos',es,Hazard,#4287f5,#022f78,1,0.0481132618552979
 'Monitoreo a largo plazo',es,Adaptation,#157a2c,#4cc75d,3,0.0478903571838587
@@ -17,6 +16,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'cambio climático de avalanchas',es,Causes,#a89216,#d8c379,1,0.0435638000231274
 'Cambios bruscos de temperatura',es,Causes,#a89216,#d9c577,2,0.0431279709738195
 'Daños por avalancha',es,Impacts,#4287f5,#63a2d9,1,0.0425689860729849
+'Desprendimiento de nieve',es,Hazard,#4287f5,#5a99fa,1,0.04253215176482278
 'Pendiente pronunciada',es,Causes,#a89216,#e0cd8b,3,0.0424477580702292
 'Personas sepultadas',es,Impacts,#4287f5,#638ed5,3,0.0417919107708373
 'Estratificación débil de nieve',es,Causes,#a89216,#fff4e0,1,0.0415618766218749
@@ -67,4 +67,4 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Avalancha húmeda',es,Hazard,#4287f5,#a3ccff,1,0.0033088789957732
 'Avalanchas espontáneas',es,Hazard,#4287f5,#b6d6ff,1,0.0024629059914188
 'Barreras antialudes',es,Mitigation,#9e3215,#d66118,1,0.0022271163758607
-'Rutas seguras señalizadas',es,Mitigation,#9e3215,#d64f18,1,0.002120067525040125
+'Rutas seguras señalizadas',es,Mitigation,#9e3215,#d64f18,1,0.0021200675250401
