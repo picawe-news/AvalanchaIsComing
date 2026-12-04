@@ -42,7 +42,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'avalancha de placa',es,Hazard,#4287f5,#022f78,1,0.0343488874807491
 'Infraestructura resistente al clima',es,Adaptation,#157a2c,#52ce62,1,0.0337087264783923
 'Redes de contención de nieve',es,Mitigation,#9e3215,#d64e18,1,0.0335692600002346
-'Placa de nieve',es,Hazard,#4287f5,#78afff,1,0.03249934453887907
+'Placa de nieve',es,Hazard,#4287f5,#78afff,1,0.032499344538879
 'Daños económicos locales',es,Impacts,#4287f5,#6399d6,1,0.0324932403696686
 'accidente mortal avalancha',es,Hazard,#4287f5,#022f78,1,0.0321020076470093
 'Nieve inestable',es,Hazard,#4287f5,#6aa5fc,1,0.0317134927011768
@@ -65,6 +65,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Avalancha de placa',es,Hazard,#4287f5,#e0efff,1,0.0074684511759361
 'Equipamiento ARVA',es,Mitigation,#9e3215,#d64b18,1,0.0043873856960931
 'Avalancha húmeda',es,Hazard,#4287f5,#a3ccff,1,0.0033088789957732
-'Rutas seguras señalizadas',es,Mitigation,#9e3215,#d64f18,1,0.0024941970882825
 'Avalanchas espontáneas',es,Hazard,#4287f5,#b6d6ff,1,0.0024629059914188
 'Barreras antialudes',es,Mitigation,#9e3215,#d66118,1,0.0022271163758607
+'Rutas seguras señalizadas',es,Mitigation,#9e3215,#d64f18,1,0.002120067525040125
