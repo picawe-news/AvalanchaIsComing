@@ -58,12 +58,12 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Terreno propenso a avalanchas',es,Hazard,#4287f5,#f5faff,1,0.02362674702515
 'Pala y sonda de rescate',es,Mitigation,#9e3215,#d64418,1,0.0184244911302263
 'Refuerzo de rutas críticas',es,Adaptation,#157a2c,#58d567,1,0.0182923284655898
-'Manto nivoso inestable',es,Hazard,#4287f5,#99c6ff,1,0.014959803991364
 'Viento fuerte sobre nieve suelta',es,Causes,#a89216,#ccb250,1,0.0132017919993588
+'Manto nivoso inestable',es,Hazard,#4287f5,#99c6ff,1,0.012715833392659399
 'Cornisa de nieve',es,Hazard,#4287f5,#87b9ff,1,0.009983614570335
 'destrucción avalanchas',es,Hazard,#4287f5,#022f78,1,0.008261419828795
 'Avalancha de placa',es,Hazard,#4287f5,#e0efff,1,0.0074684511759361
-'Equipamiento ARVA',es,Mitigation,#9e3215,#d64b18,1,0.0037292778416791353
+'Equipamiento ARVA',es,Mitigation,#9e3215,#d64b18,1,0.0037292778416791
 'Avalancha húmeda',es,Hazard,#4287f5,#a3ccff,1,0.0033088789957732
 'Avalanchas espontáneas',es,Hazard,#4287f5,#b6d6ff,1,0.0024629059914188
 'Barreras antialudes',es,Mitigation,#9e3215,#d66118,1,0.0022271163758607
