@@ -29,7 +29,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Acumulación de nieve',es,Hazard,#4287f5,#e7f3ff,2,0.0400705793119455
 'Ruptura del manto nival',es,Hazard,#4287f5,#d2e6ff,1,0.0393256622670591
 'Diseño urbano resistente a avalanchas',es,Adaptation,#157a2c,#22963a,1,0.0392386356056249
-'Sistemas de alerta de avalanchas',es,Mitigation,#9e3215,#d63a18,1,0.0390788949766159
 'Riesgo para actividades turísticas',es,Impacts,#4287f5,#63a5da,1,0.0389123881718252
 'Placa de viento',es,Hazard,#4287f5,#7fb3ff,1,0.0387323118974414
 'Inestabilidad del manto nival',es,Causes,#a89216,#c7b34a,1,0.0382399578313566
@@ -42,6 +41,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Nevada intensa',es,Hazard,#4287f5,#eff7ff,1,0.0337788066207254
 'Infraestructura resistente al clima',es,Adaptation,#157a2c,#52ce62,1,0.0337087264783923
 'Redes de contención de nieve',es,Mitigation,#9e3215,#d64e18,1,0.0335692600002346
+'Sistemas de alerta de avalanchas',es,Mitigation,#9e3215,#d63a18,1,0.03351709073012352
 'Placa de nieve',es,Hazard,#4287f5,#78afff,1,0.032499344538879
 'Daños económicos locales',es,Impacts,#4287f5,#6399d6,1,0.0324932403696686
 'Nieve inestable',es,Hazard,#4287f5,#6aa5fc,1,0.0317134927011768
@@ -55,7 +55,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Bloqueo de rutas de montaña',es,Impacts,#4287f5,#63aedf,1,0.0248880215944679
 'Planificación territorial segura',es,Adaptation,#157a2c,#1b8f35,1,0.0241714946384274
 'Terreno propenso a avalanchas',es,Hazard,#4287f5,#f5faff,1,0.02362674702515
-'accidente mortal avalancha',es,Hazard,#4287f5,#022f78,1,0.023471228274964215
+'accidente mortal avalancha',es,Hazard,#4287f5,#022f78,1,0.0234712282749642
 'Pala y sonda de rescate',es,Mitigation,#9e3215,#d64418,1,0.0184244911302263
 'Refuerzo de rutas críticas',es,Adaptation,#157a2c,#58d567,1,0.0182923284655898
 'Viento fuerte sobre nieve suelta',es,Causes,#a89216,#ccb250,1,0.0132017919993588
