@@ -11,7 +11,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Lluvia sobre nieve',es,Causes,#a89216,#eddcb1,3,0.0450049220683315
 'Acumulación rápida de nieve',es,Causes,#a89216,#d3bb63,1,0.0448978761236033
 'Avalancha de polvo',es,Hazard,#4287f5,#d8eaff,1,0.0444111163798548
-'Deslizamiento de nieve',es,Hazard,#4287f5,#91c0ff,1,0.0437385495000717
 'cambio climático de avalanchas',es,Causes,#a89216,#d8c379,1,0.0435638000231274
 'Cambios bruscos de temperatura',es,Causes,#a89216,#d9c577,2,0.0431279709738195
 'Gestión sostenible del riesgo',es,Adaptation,#157a2c,#3ab24e,3,0.0429336591638089
@@ -35,6 +34,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Avalancha seca',es,Hazard,#4287f5,#adcfff,1,0.037958019829671
 'Educación en seguridad invernal',es,Mitigation,#9e3215,#d65218,1,0.0379573041343479
 'Sistemas de control de avalanchas',es,Mitigation,#9e3215,#d63e18,1,0.0378641904363678
+'Deslizamiento de nieve',es,Hazard,#4287f5,#91c0ff,1,0.037777827075060944
 'daños por avalancha',es,Hazard,#4287f5,#022f78,1,0.0370417719424533
 'Estrategias de resiliencia comunitaria',es,Adaptation,#157a2c,#34ab49,1,0.0360882519707527
 'avalancha de placa',es,Hazard,#4287f5,#022f78,1,0.0343488874807491
@@ -48,7 +48,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Nieve reciente poco cohesionada',es,Causes,#a89216,#f3e4c4,1,0.0308034936768608
 'Capacitación comunitaria en riesgo',es,Adaptation,#157a2c,#5edc6c,1,0.0298067895432645
 'Protección de bosques protectores',es,Adaptation,#157a2c,#40b953,1,0.0294367142981348
-'Daños económicos locales',es,Impacts,#4287f5,#6399d6,1,0.02926941931421831
+'Daños económicos locales',es,Impacts,#4287f5,#6399d6,1,0.0292694193142183
 'Detonación preventiva',es,Mitigation,#9e3215,#d65a18,1,0.0267509131953912
 'Calentamiento repentino',es,Causes,#a89216,#e6d59e,1,0.0260807889766364
 'Afectación a poblaciones',es,Impacts,#4287f5,#6393d4,1,0.0249694578128325
