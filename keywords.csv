@@ -25,16 +25,16 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Interrupción de carreteras',es,Impacts,#4287f5,#639fd8,2,0.0409872947454419
 'Pérdida de vidas humanas',es,Impacts,#4287f5,#63a8db,1,0.0407594653449208
 'Corredor de avalanchas',es,Hazard,#4287f5,#c9e1ff,1,0.0405255054499619
-'Acumulación de nieve',es,Hazard,#4287f5,#e7f3ff,2,0.0400705793119455
 'Ruptura del manto nival',es,Hazard,#4287f5,#d2e6ff,1,0.0393256622670591
 'Diseño urbano resistente a avalanchas',es,Adaptation,#157a2c,#22963a,1,0.0392386356056249
+'Acumulación de nieve',es,Hazard,#4287f5,#e7f3ff,2,0.039010772415153674
 'Riesgo para actividades turísticas',es,Impacts,#4287f5,#63a5da,1,0.0389123881718252
 'Placa de viento',es,Hazard,#4287f5,#7fb3ff,1,0.0387323118974414
 'Inestabilidad del manto nival',es,Causes,#a89216,#c7b34a,1,0.0382399578313566
 'Avalancha seca',es,Hazard,#4287f5,#adcfff,1,0.037958019829671
 'Educación en seguridad invernal',es,Mitigation,#9e3215,#d65218,1,0.0379573041343479
 'Sistemas de control de avalanchas',es,Mitigation,#9e3215,#d63e18,1,0.0378641904363678
-'Deslizamiento de nieve',es,Hazard,#4287f5,#91c0ff,1,0.037777827075060944
+'Deslizamiento de nieve',es,Hazard,#4287f5,#91c0ff,1,0.0377778270750609
 'daños por avalancha',es,Hazard,#4287f5,#022f78,1,0.0370417719424533
 'Estrategias de resiliencia comunitaria',es,Adaptation,#157a2c,#34ab49,1,0.0360882519707527
 'avalancha de placa',es,Hazard,#4287f5,#022f78,1,0.0343488874807491
