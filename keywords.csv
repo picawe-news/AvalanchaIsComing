@@ -46,7 +46,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Capacitación comunitaria en riesgo',es,Adaptation,#157a2c,#5edc6c,1,0.0298067895432645
 'Protección de bosques protectores',es,Adaptation,#157a2c,#40b953,1,0.0294367142981348
 'Daños económicos locales',es,Impacts,#4287f5,#6399d6,1,0.0292694193142183
-'Nieve inestable',es,Hazard,#4287f5,#6aa5fc,1,0.029056678796000282
+'Nieve inestable',es,Hazard,#4287f5,#6aa5fc,1,0.0290566787960002
 'Sistemas de alerta de avalanchas',es,Mitigation,#9e3215,#d63a18,1,0.0287895571206049
 'Planes de evacuación locales',es,Adaptation,#157a2c,#46c058,1,0.02697809028702
 'Detonación preventiva',es,Mitigation,#9e3215,#d65a18,1,0.0267509131953912
@@ -67,4 +67,4 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Avalancha húmeda',es,Hazard,#4287f5,#a3ccff,1,0.0033088789957732
 'Avalanchas espontáneas',es,Hazard,#4287f5,#b6d6ff,1,0.0024629059914188
 'Barreras antialudes',es,Mitigation,#9e3215,#d66118,1,0.0022271163758607
-'Rutas seguras señalizadas',es,Mitigation,#9e3215,#d64f18,1,0.0015317487868413
+'Rutas seguras señalizadas',es,Mitigation,#9e3215,#d64f18,1,0.0013019864688151048
