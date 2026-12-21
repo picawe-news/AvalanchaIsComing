@@ -40,7 +40,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'avalancha de placa',es,Hazard,#4287f5,#022f78,1,0.0343488874807491
 'Nevada intensa',es,Hazard,#4287f5,#eff7ff,1,0.0337788066207254
 'Infraestructura resistente al clima',es,Adaptation,#157a2c,#52ce62,1,0.0337087264783923
-'Redes de contención de nieve',es,Mitigation,#9e3215,#d64e18,1,0.0335692600002346
 'Placa de nieve',es,Hazard,#4287f5,#78afff,1,0.032499344538879
 'Nieve reciente poco cohesionada',es,Causes,#a89216,#f3e4c4,1,0.0308034936768608
 'Capacitación comunitaria en riesgo',es,Adaptation,#157a2c,#5edc6c,1,0.0298067895432645
@@ -48,6 +47,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Daños económicos locales',es,Impacts,#4287f5,#6399d6,1,0.0292694193142183
 'Nieve inestable',es,Hazard,#4287f5,#6aa5fc,1,0.0290566787960002
 'Sistemas de alerta de avalanchas',es,Mitigation,#9e3215,#d63a18,1,0.0287895571206049
+'Redes de contención de nieve',es,Mitigation,#9e3215,#d64e18,1,0.02853387100019941
 'Planes de evacuación locales',es,Adaptation,#157a2c,#46c058,1,0.02697809028702
 'Detonación preventiva',es,Mitigation,#9e3215,#d65a18,1,0.0267509131953912
 'Calentamiento repentino',es,Causes,#a89216,#e6d59e,1,0.0260807889766364
@@ -64,7 +64,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'destrucción avalanchas',es,Hazard,#4287f5,#022f78,1,0.008261419828795
 'Avalancha de placa',es,Hazard,#4287f5,#e0efff,1,0.0074684511759361
 'Equipamiento ARVA',es,Mitigation,#9e3215,#d64b18,1,0.0037292778416791
-'Avalancha húmeda',es,Hazard,#4287f5,#a3ccff,1,0.00281254714640722
+'Avalancha húmeda',es,Hazard,#4287f5,#a3ccff,1,0.0028125471464072
 'Avalanchas espontáneas',es,Hazard,#4287f5,#b6d6ff,1,0.0024629059914188
 'Barreras antialudes',es,Mitigation,#9e3215,#d66118,1,0.0022271163758607
 'Rutas seguras señalizadas',es,Mitigation,#9e3215,#d64f18,1,0.0013019864688151
