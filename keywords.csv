@@ -1,9 +1,9 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'avalancha',es,Hazard,#4287f5,#022f78,3,0.2026676056808798
 'desastre avalancha',es,Hazard,#4287f5,#022f78,1,0.0605505592744759
-'Víctimas por avalancha',es,Impacts,#4287f5,#638ed1,2,0.0586075268704551
 'Zona de avalanchas',es,Hazard,#4287f5,#c0dcff,1,0.0564167129061064
 'Alud',es,Hazard,#4287f5,#4a8df7,1,0.0499718848979349
+'Víctimas por avalancha',es,Impacts,#4287f5,#638ed1,1,0.049816682839886835
 'Avalancha de nieve',es,Hazard,#4287f5,#3f7eee,1,0.0486733979263973
 'nieve y avalanchas',es,Causes,#a89216,#d8c379,1,0.0464115371345018
 'Acumulación rápida de nieve',es,Causes,#a89216,#d3bb63,1,0.0448978761236033
@@ -22,7 +22,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Perros de búsqueda en avalanchas',es,Mitigation,#9e3215,#d64718,1,0.0413065085543436
 'Vibraciones humanas o maquinaria',es,Causes,#a89216,#f9eccf,1,0.0411403631571874
 'Interrupción de carreteras',es,Impacts,#4287f5,#639fd8,2,0.0409872947454419
-'avalanchas muertos',es,Hazard,#4287f5,#022f78,1,0.04089627257700321
+'avalanchas muertos',es,Hazard,#4287f5,#022f78,1,0.0408962725770032
 'Pérdida de vidas humanas',es,Impacts,#4287f5,#63a8db,1,0.0407594653449208
 'Corredor de avalanchas',es,Hazard,#4287f5,#c9e1ff,1,0.0405255054499619
 'Ruptura del manto nival',es,Hazard,#4287f5,#d2e6ff,1,0.0393256622670591
