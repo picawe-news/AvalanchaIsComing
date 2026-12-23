@@ -33,13 +33,13 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Avalancha seca',es,Hazard,#4287f5,#adcfff,1,0.037958019829671
 'Educación en seguridad invernal',es,Mitigation,#9e3215,#d65218,1,0.0379573041343479
 'Sistemas de control de avalanchas',es,Mitigation,#9e3215,#d63e18,1,0.0378641904363678
-'Deslizamiento de nieve',es,Hazard,#4287f5,#91c0ff,1,0.0377778270750609
 'daños por avalancha',es,Hazard,#4287f5,#022f78,1,0.0370417719424533
 'Estrategias de resiliencia comunitaria',es,Adaptation,#157a2c,#34ab49,1,0.0360882519707527
-'Corredor de avalanchas',es,Hazard,#4287f5,#c9e1ff,1,0.034446679632467614
+'Corredor de avalanchas',es,Hazard,#4287f5,#c9e1ff,1,0.0344466796324676
 'avalancha de placa',es,Hazard,#4287f5,#022f78,1,0.0343488874807491
 'Nevada intensa',es,Hazard,#4287f5,#eff7ff,1,0.0337788066207254
 'Infraestructura resistente al clima',es,Adaptation,#157a2c,#52ce62,1,0.0337087264783923
+'Deslizamiento de nieve',es,Hazard,#4287f5,#91c0ff,1,0.03301124301380177
 'Placa de nieve',es,Hazard,#4287f5,#78afff,1,0.032499344538879
 'Nieve reciente poco cohesionada',es,Causes,#a89216,#f3e4c4,1,0.0308034936768608
 'Capacitación comunitaria en riesgo',es,Adaptation,#157a2c,#5edc6c,1,0.0298067895432645
