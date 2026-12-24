@@ -17,7 +17,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Pendiente pronunciada',es,Causes,#a89216,#e0cd8b,3,0.0424477580702292
 'Personas sepultadas',es,Impacts,#4287f5,#638ed5,3,0.0417919107708373
 'Estratificación débil de nieve',es,Causes,#a89216,#fff4e0,1,0.0415618766218749
-'Gestión sostenible del riesgo',es,Adaptation,#157a2c,#3ab24e,3,0.04145405028923757
+'Gestión sostenible del riesgo',es,Adaptation,#157a2c,#3ab24e,3,0.0414540502892375
 'Destrucción de infraestructuras',es,Impacts,#4287f5,#6390d3,3,0.0413408278948767
 'Perros de búsqueda en avalanchas',es,Mitigation,#9e3215,#d64718,1,0.0413065085543436
 'Vibraciones humanas o maquinaria',es,Causes,#a89216,#f9eccf,1,0.0411403631571874
@@ -58,8 +58,8 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Planificación territorial segura',es,Adaptation,#157a2c,#1b8f35,1,0.0215958754426632
 'Pala y sonda de rescate',es,Mitigation,#9e3215,#d64418,1,0.0184244911302263
 'Refuerzo de rutas críticas',es,Adaptation,#157a2c,#58d567,1,0.0182923284655898
-'Viento fuerte sobre nieve suelta',es,Causes,#a89216,#ccb250,1,0.0132017919993588
 'Manto nivoso inestable',es,Hazard,#4287f5,#99c6ff,1,0.0127158333926593
+'Viento fuerte sobre nieve suelta',es,Causes,#a89216,#ccb250,1,0.011371538199454979
 'Cornisa de nieve',es,Hazard,#4287f5,#87b9ff,1,0.0093861623847847
 'destrucción avalanchas',es,Hazard,#4287f5,#022f78,1,0.008261419828795
 'Avalancha de placa',es,Hazard,#4287f5,#e0efff,1,0.0074684511759361
