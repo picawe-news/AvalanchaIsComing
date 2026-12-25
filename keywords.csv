@@ -6,7 +6,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Víctimas por avalancha',es,Impacts,#4287f5,#638ed1,1,0.0498166828398868
 'Avalancha de nieve',es,Hazard,#4287f5,#3f7eee,1,0.0486733979263973
 'nieve y avalanchas',es,Causes,#a89216,#d8c379,1,0.0464115371345018
-'Acumulación rápida de nieve',es,Causes,#a89216,#d3bb63,1,0.0448978761236033
 'Avalancha de polvo',es,Hazard,#4287f5,#d8eaff,1,0.0444111163798548
 'cambio climático de avalanchas',es,Causes,#a89216,#d8c379,1,0.0435638000231274
 'Lluvia sobre nieve',es,Causes,#a89216,#eddcb1,3,0.0432060287580817
@@ -28,6 +27,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Diseño urbano resistente a avalanchas',es,Adaptation,#157a2c,#22963a,1,0.0392386356056249
 'Riesgo para actividades turísticas',es,Impacts,#4287f5,#63a5da,1,0.0389123881718252
 'Placa de viento',es,Hazard,#4287f5,#7fb3ff,1,0.0387323118974414
+'Acumulación rápida de nieve',es,Causes,#a89216,#d3bb63,1,0.03861323970506281
 'Inestabilidad del manto nival',es,Causes,#a89216,#c7b34a,1,0.0382399578313566
 'Acumulación de nieve',es,Hazard,#4287f5,#e7f3ff,3,0.0381104165528805
 'Avalancha seca',es,Hazard,#4287f5,#adcfff,1,0.037958019829671
@@ -63,7 +63,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Cornisa de nieve',es,Hazard,#4287f5,#87b9ff,1,0.0093861623847847
 'destrucción avalanchas',es,Hazard,#4287f5,#022f78,1,0.008261419828795
 'Avalancha de placa',es,Hazard,#4287f5,#e0efff,1,0.0074684511759361
-'Equipamiento ARVA',es,Mitigation,#9e3215,#d64b18,1,0.003169886165427235
+'Equipamiento ARVA',es,Mitigation,#9e3215,#d64b18,1,0.0031698861654272
 'Avalancha húmeda',es,Hazard,#4287f5,#a3ccff,1,0.0028125471464072
 'Avalanchas espontáneas',es,Hazard,#4287f5,#b6d6ff,1,0.0024629059914188
 'Barreras antialudes',es,Mitigation,#9e3215,#d66118,1,0.0022271163758607
