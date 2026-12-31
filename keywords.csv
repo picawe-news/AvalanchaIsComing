@@ -13,7 +13,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Desprendimiento de nieve',es,Hazard,#4287f5,#5a99fa,1,0.0425321517648227
 'Monitoreo a largo plazo',es,Adaptation,#157a2c,#4cc75d,3,0.0425074786062798
 'Pendiente pronunciada',es,Causes,#a89216,#e0cd8b,3,0.0424477580702292
-'Personas sepultadas',es,Impacts,#4287f5,#638ed5,3,0.0417919107708373
 'Estratificación débil de nieve',es,Causes,#a89216,#fff4e0,1,0.0415618766218749
 'Gestión sostenible del riesgo',es,Adaptation,#157a2c,#3ab24e,3,0.0414540502892375
 'Destrucción de infraestructuras',es,Impacts,#4287f5,#6390d3,3,0.0413408278948767
@@ -35,6 +34,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'cambio climático de avalanchas',es,Causes,#a89216,#d8c379,1,0.0371792450196582
 'daños por avalancha',es,Hazard,#4287f5,#022f78,1,0.0370417719424533
 'Estrategias de resiliencia comunitaria',es,Adaptation,#157a2c,#34ab49,1,0.0360882519707527
+'Personas sepultadas',es,Impacts,#4287f5,#638ed5,2,0.0355233791552117
 'Corredor de avalanchas',es,Hazard,#4287f5,#c9e1ff,1,0.0344466796324676
 'avalancha de placa',es,Hazard,#4287f5,#022f78,1,0.0343488874807491
 'Nevada intensa',es,Hazard,#4287f5,#eff7ff,1,0.0337788066207254
@@ -57,7 +57,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'accidente mortal avalancha',es,Hazard,#4287f5,#022f78,1,0.0234712282749642
 'Pala y sonda de rescate',es,Mitigation,#9e3215,#d64418,1,0.0184244911302263
 'Refuerzo de rutas críticas',es,Adaptation,#157a2c,#58d567,1,0.0182923284655898
-'Planificación territorial segura',es,Adaptation,#157a2c,#1b8f35,1,0.017245684257324145
+'Planificación territorial segura',es,Adaptation,#157a2c,#1b8f35,1,0.0172456842573241
 'Viento fuerte sobre nieve suelta',es,Causes,#a89216,#ccb250,1,0.0098158224695366
 'Cornisa de nieve',es,Hazard,#4287f5,#87b9ff,1,0.0093861623847847
 'Manto nivoso inestable',es,Hazard,#4287f5,#99c6ff,1,0.0091871896261963
