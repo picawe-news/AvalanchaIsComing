@@ -59,8 +59,8 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Refuerzo de rutas críticas',es,Adaptation,#157a2c,#58d567,1,0.0182923284655898
 'Planificación territorial segura',es,Adaptation,#157a2c,#1b8f35,1,0.0172456842573241
 'Viento fuerte sobre nieve suelta',es,Causes,#a89216,#ccb250,1,0.0098158224695366
-'Cornisa de nieve',es,Hazard,#4287f5,#87b9ff,1,0.0093861623847847
 'Manto nivoso inestable',es,Hazard,#4287f5,#99c6ff,1,0.0091871896261963
+'Cornisa de nieve',es,Hazard,#4287f5,#87b9ff,1,0.008878328027066994
 'destrucción avalanchas',es,Hazard,#4287f5,#022f78,1,0.008261419828795
 'Avalancha de placa',es,Hazard,#4287f5,#e0efff,1,0.0067982284995456
 'Equipamiento ARVA',es,Mitigation,#9e3215,#d64b18,1,0.0031698861654272
