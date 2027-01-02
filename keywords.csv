@@ -34,7 +34,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'daños por avalancha',es,Hazard,#4287f5,#022f78,1,0.0370417719424533
 'Estrategias de resiliencia comunitaria',es,Adaptation,#157a2c,#34ab49,1,0.0360882519707527
 'Personas sepultadas',es,Impacts,#4287f5,#638ed5,2,0.0355233791552117
-'Riesgo para actividades turísticas',es,Impacts,#4287f5,#63a5da,1,0.03472569494605142
+'Riesgo para actividades turísticas',es,Impacts,#4287f5,#63a5da,1,0.0347256949460514
 'Corredor de avalanchas',es,Hazard,#4287f5,#c9e1ff,1,0.0344466796324676
 'avalancha de placa',es,Hazard,#4287f5,#022f78,1,0.0343488874807491
 'Nevada intensa',es,Hazard,#4287f5,#eff7ff,1,0.0337788066207254
@@ -49,12 +49,12 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Redes de contención de nieve',es,Mitigation,#9e3215,#d64e18,1,0.0285338710001994
 'Planes de evacuación locales',es,Adaptation,#157a2c,#46c058,1,0.02697809028702
 'Detonación preventiva',es,Mitigation,#9e3215,#d65a18,1,0.0267509131953912
-'Calentamiento repentino',es,Causes,#a89216,#e6d59e,1,0.0260807889766364
 'Protección de bosques protectores',es,Adaptation,#157a2c,#40b953,1,0.0251712221534145
 'Afectación a poblaciones',es,Impacts,#4287f5,#6393d4,1,0.0249694578128325
 'Bloqueo de rutas de montaña',es,Impacts,#4287f5,#63aedf,1,0.0248880215944679
 'Terreno propenso a avalanchas',es,Hazard,#4287f5,#f5faff,1,0.02362674702515
 'accidente mortal avalancha',es,Hazard,#4287f5,#022f78,1,0.0234712282749642
+'Calentamiento repentino',es,Causes,#a89216,#e6d59e,1,0.02336879063014094
 'Pala y sonda de rescate',es,Mitigation,#9e3215,#d64418,1,0.0184244911302263
 'Refuerzo de rutas críticas',es,Adaptation,#157a2c,#58d567,1,0.0182923284655898
 'Planificación territorial segura',es,Adaptation,#157a2c,#1b8f35,1,0.0172456842573241
